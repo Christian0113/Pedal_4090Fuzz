@@ -1,0 +1,55 @@
+{
+   "file_counts" : 10,
+   "file_list" : [
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GBL",
+         "layer_name" : "bl"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GBO",
+         "layer_name" : "bo"
+      },
+      {
+         "file_describe_code" : 4,
+         "file_name" : "4069 fuzz pedal.GBP",
+         "layer_name" : "nil"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GBS",
+         "layer_name" : "bs"
+      },
+      {
+         "file_describe_code" : 2,
+         "file_name" : "4069 fuzz pedal.GKO",
+         "layer_name" : "gko"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GTL",
+         "layer_name" : "tl"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GTO",
+         "layer_name" : "to"
+      },
+      {
+         "file_describe_code" : 4,
+         "file_name" : "4069 fuzz pedal.GTP",
+         "layer_name" : "nil"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.GTS",
+         "layer_name" : "ts"
+      },
+      {
+         "file_describe_code" : 0,
+         "file_name" : "4069 fuzz pedal.XLN",
+         "layer_name" : "drl"
+      }
+   ]
+}
